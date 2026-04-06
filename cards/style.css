@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-height: 100vh;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 40px 0;
+}
+
+.container .cards {
+  position: relative;
+  width: 350px;
+  height: 520px;
+  background: #ccc;
+  margin: 20px;
+  border-radius: 40px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.container .cards::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.2);
+  z-index: 1000;
+}
+.container .cards::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 80px;
+  background: red;
+}
+
+.container .cards .icon {
+  position: relative;
+  background: #333;
+  width: 100%;
+  height: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container .cards .icon::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: #ccc;
+}
+
+.container .cards .icon::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: #333;
+  border-bottom-left-radius: 80px;
+}
+
+.container .cards .icon img {
+  filter: invert(1);
+  max-height: 120px;
+  z-index: 100;
+}
+
+.container .cards .content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: #333;
+}
+.container .cards .content::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: #ccc;
+  border-top-right-radius: 80px;
+}
+
+.container .cards .content {
+  position: relative;
+  height: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+.container .cards:nth-child(1) .icon,
+.container .cards:nth-child(1) .icon::after,
+.container .cards:nth-child(1) .content::before
+ {
+  background: #0cc58e;
+}
+.container .cards:nth-child(1) .content,
+.container .cards:nth-child(1) .icon::before,
+.container .cards:nth-child(1) .content::after
+{
+  background: #effaf0;
+}
+.container .cards:nth-child(2) .icon,
+.container .cards:nth-child(2) .icon::after,
+.container .cards:nth-child(2) .content::before
+ {
+  background: #f234f5;
+}
+.container .cards:nth-child(2) .content,
+.container .cards:nth-child(2) .icon::before,
+.container .cards:nth-child(2) .content::after
+{
+  background: #ffe9ff;
+}
+.container .cards:nth-child(3) .icon,
+.container .cards:nth-child(3) .icon::after,
+.container .cards:nth-child(3) .content::before
+ {
+  background: #3f8fff;
+}
+.container .cards:nth-child(3) .content,
+.container .cards:nth-child(3) .icon::before,
+.container .cards:nth-child(3) .content::after
+{
+  background: #e7eeff;
+}
